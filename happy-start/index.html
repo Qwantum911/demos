@@ -1,57 +1,73 @@
-<!DOCTYPE html>
-<html lang="ru"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Happy Start — Частный детский сад (демо)</title>
-<meta name="robots" content="noindex,nofollow">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
-<style>
-:root{--a:#ec4899;--ink:#0f172a;--mut:#64748b;--bg:#f8fafc;--line:#e2e8f0}
-*{box-sizing:border-box;margin:0}body{font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
-a{color:inherit}.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.demo{background:#fef3c7;color:#78350f;font-size:13px;text-align:center;padding:8px 12px}
-header{position:sticky;top:0;background:rgba(248,250,252,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{font-weight:800;font-size:20px;letter-spacing:-.02em}.logo i{color:var(--a);font-style:normal}
-.btn{display:inline-block;background:var(--a);color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:12px;border:0;cursor:pointer;font:inherit;font-weight:600}
-.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
-.hero{padding:64px 0 40px}.kicker{color:var(--a);font-weight:600;font-size:14px;text-transform:uppercase;letter-spacing:.06em}
-.hero h1{font-size:clamp(32px,6vw,58px);line-height:1.05;letter-spacing:-.03em;margin:12px 0 16px;max-width:820px}
-.hero p.lead{font-size:18px;color:var(--mut);max-width:620px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.facts{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}.fact{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;min-width:150px}
-.fact b{display:block;font-size:22px}.fact span{color:var(--mut);font-size:14px}
-section{padding:48px 0}h2{font-size:clamp(26px,4vw,36px);letter-spacing:-.02em;margin-bottom:24px}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:8px}
-.card .num{color:var(--a);font-weight:800}.card h3{font-size:20px}.card p{color:var(--mut);flex:1}.link{color:var(--a);font-weight:600;text-decoration:none}
-ol.steps{list-style:none;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-ol.steps li{display:flex;gap:14px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
-ol.steps span{flex:none;width:36px;height:36px;border-radius:50%;background:var(--a);color:#fff;display:grid;place-items:center;font-weight:800}
-ol.steps p{color:var(--mut);font-size:15px}
-.formbox{background:var(--ink);color:#fff;border-radius:24px;padding:32px;display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
-.formbox p{color:#cbd5e1}form{display:grid;gap:12px}label{display:grid;gap:6px;font-size:14px;color:#cbd5e1}
-input,select{font:inherit;padding:12px 14px;border-radius:10px;border:1px solid #334155;background:#1e293b;color:#fff}
-.ok{display:none;background:#14532d;color:#dcfce7;padding:14px;border-radius:12px}
-footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--mut);font-size:15px}
-footer .wrap{display:grid;gap:8px}footer b{color:var(--ink)}.cl{display:flex;flex-wrap:wrap;gap:8px 20px}
-@media(max-width:600px){.hero{padding:40px 0 24px}header .btn{padding:10px 14px;font-size:14px}}
-</style></head><body>
-<div class="demo">Демо-концепт сайта для «Happy Start». Это не официальный сайт: тексты примерные и заменяются на ваши. Сделал Даниэль, Telegram @Antyushev</div>
-<header><div class="wrap"><div class="logo">Happy Start<i>.</i></div><a class="btn" href="#form">Пробное занятие</a></div></header>
-<main>
-<div class="wrap hero"><div class="kicker">Частный детский сад</div><h1>Счастливое начало большого будущего вашего ребёнка</h1>
-<p class="lead">ул. Барчиной, 34, Мирабадский район · 2 филиала</p>
-<div class="actions"><a class="btn" href="#form">Записаться на пробный день</a></div>
-<div class="facts"><div class="fact"><b>★ 5,0</b><span>7 оценок в 2GIS</span></div><div class="fact"><b>2</b><span>филиала по Ташкенту</span></div><div class="fact"><b>с 08:30</b><span>часы работы</span></div></div></div>
-<section><div class="wrap"><h2>Направления</h2><div class="grid"><article class="card"><div class="num">01</div><h3>Группы по возрасту</h3><p>Дети занимаются с ровесниками, в своём темпе.</p><a class="link" href="#form">Узнать подробнее →</a></article><article class="card"><div class="num">02</div><h3>Английский каждый день</h3><p>Язык в игре, песнях и общении.</p><a class="link" href="#form">Узнать подробнее →</a></article><article class="card"><div class="num">03</div><h3>Подготовка к школе</h3><p>Чтение, счёт, письмо и привычка учиться.</p><a class="link" href="#form">Узнать подробнее →</a></article></div></div></section>
-<section><div class="wrap"><h2>Как начать</h2><ol class="steps"><li><span>1</span><div><b>Оставляете заявку</b><p>Имя и телефон, 20 секунд. Администратор перезвонит в течение дня.</p></div></li><li><span>2</span><div><b>Пробное занятие</b><p>Знакомитесь с преподавателем, определяем ваш уровень.</p></div></li><li><span>3</span><div><b>Учитесь в группе</b><p>Подбираем удобное время и филиал рядом с домом.</p></div></li></ol></div></section>
-<section id="form"><div class="wrap"><div class="formbox"><div><h2>Запишитесь на пробное занятие</h2><p>Оставьте имя и телефон — администратор перезвонит и подберёт удобное время.</p></div>
-<form onsubmit="event.preventDefault();this.style.display='none';document.getElementById('ok').style.display='block'">
-<label>Ваше имя<input name="name" required placeholder="Имя"></label>
-<label>Телефон<input name="phone" required type="tel" placeholder="+998 __ ___-__-__"></label>
-<label>Направление<select name="course"><option>Группы по возрасту</option><option>Английский каждый день</option><option>Подготовка к школе</option></select></label><label>Когда удобно<select name="time"><option>Утром</option><option>Днём</option><option>Вечером</option><option>В выходные</option></select></label>
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Happy Start — демо сайта</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800;900&family=Caveat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>:root{--bg:#fff7f0;--ink:#3a2418;--a1:#e0602a;--a2:#3fb89a;--soft:#ffe6d6}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.55}
+a{color:inherit}img,svg{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.ribbon{background:var(--ink);color:var(--bg);font:500 13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 14px}
+.ribbon a{color:inherit}
+:focus-visible{outline:3px solid var(--a1);outline-offset:3px}
+.btn{display:inline-block;border:0;cursor:pointer;text-decoration:none;font:inherit;font-weight:700;padding:15px 24px}
+label{display:grid;gap:6px;font-size:15px}
+input,select{font:inherit;font-size:16px;padding:13px 14px;width:100%}
+.book-in{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));align-items:start}
+.book-form{display:grid;gap:14px}.book-ok{padding:18px;font-size:16px}
+.foot{padding:40px 0 56px}.foot-in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+.foot-name{font-weight:700;font-size:18px;margin-bottom:6px}.foot-links{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:flex-start}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+body{font-family:Rubik,system-ui,sans-serif}
+.top{padding:18px 0}.top .wrap{display:flex;justify-content:space-between;align-items:center}
+.mark{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;text-decoration:none}
+.mark i{width:30px;height:30px;border-radius:42% 58% 63% 37%/45% 41% 59% 55%;background:var(--a1);display:block;box-shadow:8px 6px 0 -2px var(--a2)}
+.btn{background:var(--a1);color:#fff;border-radius:999px;box-shadow:4px 4px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.btn.small{padding:10px 18px;font-size:15px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:36px 22px 70px}
+.hero h1{font-size:clamp(36px,5.6vw,64px);line-height:1.04;font-weight:800;letter-spacing:-.02em;margin-bottom:18px}
+.hero p.sub{font-size:19px;max-width:30em;margin-bottom:28px;opacity:.85}
+.note{font-family:Caveat,cursive;font-size:26px;color:var(--a2);line-height:1.1}
+.day{background:#fff;border-radius:30px;padding:26px 26px 18px;transform:rotate(-1.5deg);border:3px solid var(--ink);box-shadow:10px 10px 0 var(--a2)}
+.day ol{list-style:none;margin-top:10px}.day li{display:grid;grid-template-columns:72px 1fr;gap:10px;padding:11px 0;border-top:2px dashed var(--soft);font-size:17px}
+.day li b{color:var(--a1)}
+.ages{background:#fff;border:3px solid var(--ink);border-radius:30px;padding:24px;box-shadow:10px 10px 0 var(--a2)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 20px}.chips button{font:inherit;font-weight:700;font-size:17px;padding:10px 18px;border-radius:999px;border:2px solid var(--ink);background:var(--soft);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--a1);color:#fff}
+.age-panel h3{font-size:28px;margin-bottom:8px}.age-panel p{font-size:18px}
+.sky{position:relative}.sky svg{width:100%;height:auto}
+.make{padding:20px 0 70px}.make h2,.book h2{font-size:clamp(28px,4vw,42px);font-weight:800;margin-bottom:26px;letter-spacing:-.01em}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.tile{padding:24px 22px;border-radius:26px;border:3px solid var(--ink);background:#fff}
+.tile:nth-child(3n+1){background:var(--soft);transform:rotate(-.8deg)}.tile:nth-child(3n+2){transform:rotate(.6deg)}
+.tile h3{font-size:21px;margin-bottom:6px}.tile p{font-size:16px;opacity:.85}
+.notes{display:flex;flex-wrap:wrap;gap:18px;padding-bottom:70px}
+.notes p{font-family:Caveat,cursive;font-size:25px;background:#fff7c9;color:#3a3000;padding:16px 20px 14px;max-width:270px;box-shadow:0 8px 14px -8px rgba(0,0,0,.25);position:relative}
+.notes p:nth-child(even){transform:rotate(1.6deg)}.notes p:nth-child(odd){transform:rotate(-1.4deg)}
+.notes p::before{content:"";position:absolute;top:-10px;left:50%;width:64px;height:20px;margin-left:-32px;background:rgba(255,255,255,.7);transform:rotate(-3deg)}
+.book{background:var(--a1);color:#fff;padding:64px 0;border-radius:44px 44px 0 0}
+.book p{font-size:18px;opacity:.95}.book input,.book select{border:2px solid var(--ink);border-radius:16px;background:#fff;color:var(--ink)}
+.book .btn{background:var(--a2);color:var(--ink)}.book-ok{background:#fff;color:var(--ink);border-radius:20px}
+.foot{background:var(--a1);color:#fff}.foot a{color:#fff}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:20px}}
+</style></head><body><div class="ribbon">Это демо-концепт сайта для «Happy Start». Тексты и фото заменяются на ваши. Сделал Даниэль, Telegram <a href="https://t.me/Antyushev">@Antyushev</a></div><header class="top"><div class="wrap"><a class="mark" href="#"><i></i>Happy Start</a><a class="btn small" href="#book">Записаться</a></div></header>
+<main><section class="wrap hero"><div><p class="note">Частный детский сад</p><h1>Счастливое начало большого будущего</h1><p class="sub">Детский сад на Барчиной, 34. Распорядок, летний клуб и праздники — всё, что родители смотрят у нас в сторис, теперь на одной странице.</p>
+<a class="btn" href="#book">Записаться на пробный день</a></div><div class="sky"><svg viewBox="0 0 420 380" role="img" aria-label="Ракета взлетает к звёздам">
+<circle cx="330" cy="300" r="70" fill="var(--soft)"/><circle cx="300" cy="280" r="14" fill="#fff" opacity=".7"/>
+<g fill="var(--a2)"><circle cx="60" cy="60" r="5"/><circle cx="120" cy="30" r="3"/><circle cx="360" cy="60" r="4"/><circle cx="40" cy="200" r="3"/><circle cx="250" cy="40" r="3"/></g>
+<path d="M90 330 Q170 260 205 170" stroke="var(--a2)" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 22" fill="none"/>
+<g transform="translate(205 160) rotate(35)"><path d="M0-95 C34-60 38-10 30 40 L-30 40 C-38-10-34-60 0-95Z" fill="#fff" stroke="var(--ink)" stroke-width="5"/>
+<circle cy="-28" r="16" fill="var(--a2)" stroke="var(--ink)" stroke-width="5"/><path d="M-30 10 L-58 52 L-28 44Z M30 10 L58 52 L28 44Z" fill="var(--a1)" stroke="var(--ink)" stroke-width="5" stroke-linejoin="round"/>
+<path d="M-18 44 Q0 98 18 44Z" fill="var(--a1)"/></g></svg></div></section>
+<section class="make"><div class="wrap"><h2>Чем занимаемся</h2><div class="tiles"><article class="tile"><h3>Режим дня</h3><p>Понятное расписание: занятия, прогулки, еда и сон.</p></article><article class="tile"><h3>Развивающие занятия</h3><p>Речь, счёт, творчество — каждый день.</p></article><article class="tile"><h3>Летний клуб</h3><p>Лето в саду с программой и прогулками.</p></article><article class="tile"><h3>Праздники</h3><p>Дни рождения и вечеринки для детей.</p></article></div></div></section>
+<section class="wrap notes" aria-label="Коротко о нас"><p>2 филиала</p><p>Рейтинг 5,0 в 2GIS</p><p>Можно прийти на пробный урок</p></section>
+<section class="book" id="book"><div class="wrap book-in">
+<div class="book-text"><h2>Приходите знакомиться</h2><p>Оставьте телефон — администратор перезвонит и подберёт удобный день.</p></div>
+<form class="book-form" onsubmit="event.preventDefault();this.hidden=true;this.nextElementSibling.hidden=false">
+<label>Ваше имя<input name="name" required autocomplete="name" placeholder="Как к вам обращаться"></label>
+<label>Телефон<input name="phone" required type="tel" autocomplete="tel" placeholder="+998"></label>
+<label>Направление<select name="course"><option>Режим дня</option><option>Развивающие занятия</option><option>Летний клуб</option><option>Праздники</option></select></label>
 <button class="btn" type="submit">Записаться на пробный день</button></form>
-<div class="ok" id="ok">Готово! В рабочей версии заявка сразу придёт администратору в Telegram. Это демо, поэтому данные никуда не отправлены.</div>
-</div></div></section>
-</main>
-<footer><div class="wrap"><b>Happy Start</b><span>ул. Барчиной, 34, Мирабадский район</span><div class="cl"><a href="tel:+998908255095">+998 90 825-50-95</a><a href="https://instagram.com/happystart_kindergarten" target="_blank" rel="noopener">Instagram @happystart_kindergarten</a><a href="https://2gis.uz/tashkent/firm/70000001063893728" target="_blank" rel="noopener">Открыть в 2GIS</a></div></div></footer>
-</body></html>
+<div class="book-ok" hidden role="status"><b>Заявка принята.</b> В рабочей версии она сразу придёт администратору в Telegram. Это демо, поэтому данные никуда не отправлены.</div>
+</div></section></main><footer class="foot"><div class="wrap foot-in"><div><p class="foot-name">Happy Start</p><p>ул. Барчиной, 34, Мирабадский район</p><p>с 08:30</p></div><nav class="foot-links"><a href="tel:+998908255095">+998 90 825-50-95</a><a href="https://instagram.com/happystart_kindergarten" target="_blank" rel="noopener">Instagram</a><a href="https://2gis.uz/tashkent/firm/70000001063893728" target="_blank" rel="noopener">Маршрут в 2GIS</a></nav></div></footer></body></html>
